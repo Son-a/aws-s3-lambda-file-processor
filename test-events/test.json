@@ -1,0 +1,16 @@
+{
+    "Records": [
+        {
+            "eventName": "ObjectCreated:Put",
+            "s3": {
+                "bucket": {
+                    "name": "my-upload-trigger-bucket-786"
+                },
+                "object": {
+                    "key": "test.pdf",
+                    "size": 102400
+                }
+            }
+        }
+    ]
+}
